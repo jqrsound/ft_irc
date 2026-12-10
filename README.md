@@ -1,5 +1,3 @@
-_This project has been created as part of the 42 curriculum by foogungb and aielo_
-
 # ft_irc — IRC Server
 
 ## Table of Contents
@@ -14,7 +12,6 @@ _This project has been created as part of the 42 curriculum by foogungb and aiel
 - [Resources](#resources)
   - [Documentation](#documentation)
   - [AI Usage](#ai-usage)
-- [Project Status](#project-status)
 - [Additional Documentation](#additional-documentation)
 - [Authors](#authors)
 
@@ -144,5 +141,6 @@ AI-generated suggestions were used as guidance rather than treated as authoritat
 
 ## Authors
 
-- [foogungb](https://github.com/folarin-ogungbemi)
 - [aielo](https://github.com/jqrsound)
+- [foogungb](https://github.com/folarin-ogungbemi)
+
