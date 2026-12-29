@@ -141,6 +141,6 @@ AI-generated suggestions were used as guidance rather than treated as authoritat
 
 ## Authors
 
-- [aielo](https://github.com/jqrsound)
+- [jqrsound](https://github.com/jqrsound)
 - [foogungb](https://github.com/folarin-ogungbemi)
 
